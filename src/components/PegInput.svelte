@@ -228,9 +228,10 @@
     >
     <Title id="qrscan-title">
       {#if DEFAULT_PEG_ABBR && DEFAULT_PEG_COIN }
-        Scan the digital coin (QR code) of a well-known currency, or use {DEFAULT_PEG_ABBR}
+        Press the "Use {DEFAULT_PEG_ABBR}" button below, or scan the
+        digital coin (QR code) of a well-known currency.
       {:else}
-        Scan the digital coin (QR code) of a well-known currency
+        Scan the digital coin (QR code) of a well-known currency.
       {/if}
     </Title>
     <Content id="qrscan-content">
