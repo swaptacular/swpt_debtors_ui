@@ -35,7 +35,7 @@
     'currency, and will make automatic exchanges with your currency very unlikely.'
   )
   const currencyChangeAlert = (
-    'Changing the currency name, the currency abbreviation, the amount divisor, ' +
+    'Changing the currency issuer, the currency unit, the amount divisor, ' +
     'or the number of displayed decimal places on a currency that is already in ' +
     'use, is likely to provoke distrust, and may aggravate the users of your currency.'
   )
@@ -230,7 +230,7 @@
               input$maxlength="40"
               bind:invalid={invalidCurrencyName}
               bind:value={debtorName}
-              label="Currency name"
+              label="Currency issuer"
               >
               <svelte:fragment slot="trailingIcon">
                 {#if invalidCurrencyName}
@@ -254,7 +254,7 @@
               input$spellcheck="false"
               bind:invalid={invalidCurrencyAbbreviation}
               bind:value={unit}
-              label="Currency abbreviation"
+              label="Currency unit"
               >
               <svelte:fragment slot="trailingIcon">
                 {#if invalidCurrencyAbbreviation}
